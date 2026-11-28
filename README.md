@@ -1,3 +1,5 @@
+![Vibe Super OS](VSO.png)
+
 # Vibe-SUPER-OS-launcher
 Мой лучший андроид ТВ лаунчер с эффектами apple tv windows и игрового режима и возможность управлять с телефона.
 
